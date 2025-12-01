@@ -1,0 +1,3 @@
+O package config foi criado para centralizar todas as configurações essenciais do Gateway, mantendo o projeto organizado e fácil de entender. Nele ficam definidas as rotas que o Gateway utiliza, as regras de CORS para permitir o acesso do front-end e a configuração responsável por decodificar e validar JWTs. Dessa forma, todas as regras e comportamentos globais do Gateway ficam agrupados em um único lugar.
+
+Utilizar mesmo sistema do módulo 1 para realizar login
